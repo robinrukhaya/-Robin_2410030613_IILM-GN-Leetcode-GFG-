@@ -556,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/robinrukhaya/Leetcode-GFG/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/robinrukhaya/-Robin_2410030613_IILM-GN-Leetcode-GFG-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/robinrukhaya/-Robin_2410030613_IILM-GN-Leetcode-GFG-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0328-odd-even-linked-list](https://github.com/robinrukhaya/-Robin_2410030613_IILM-GN-Leetcode-GFG-/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
